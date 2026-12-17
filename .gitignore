@@ -19,6 +19,9 @@ env/
 .vscode/
 .cspell/
 
+# Reports - keep locally, do not upload
+Reports/
+
 # Operating system files
 .DS_Store
 Thumbs.db
